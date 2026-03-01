@@ -6,10 +6,9 @@ This repository contains the reproducibility package for the FR2TDD project, whi
 
 The FR2TDD system is designed as a VS Code extension that takes an SRS document as input and performs the following steps:
 1. **SRS Parsing:** Extracts functional requirements and use cases from the SRS document.
-2. **Contract Generation:** Creates a detailed API contract/specification based on the extracted functionalities.
-3. **Test Generation:** Generates comprehensive test cases (e.g., using Pytest for Python) based on the contract.
-4. **Code Generation:** Generates MVC-structured code (e.g., Flask for Python) that aims to pass the generated tests.
-5. **Feedback Loop:** Iteratively refines the generated code based on test failures until all tests pass.
+2. **Test Generation:** Generates comprehensive test cases (e.g., using Pytest for Python) based on the contract.
+3. **Code Generation:** Generates MVC-structured code (e.g., Flask for Python) that aims to pass the generated tests.
+4. **Feedback Loop:** Iteratively refines the generated code based on test failures until all tests pass.
 
 This reproducibility package provides the datasets, prompts, and results used in our experiments.
 
